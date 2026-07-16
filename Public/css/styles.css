@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Aurex — Demo Bank (Simulated)</title>
+<meta name="description" content="Aurex is a demo banking interface. All balances and transactions are simulated — no real money, no real accounts." />
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Fraunces:wght@500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/css/styles.css" />
+</head>
+<body>
+
+<div id="demo-banner">
+  <span>⚠ DEMO MODE — Aurex is a portfolio/demo project. All balances and transactions are simulated. No real money is involved.</span>
+</div>
+
+<div id="app"></div>
+
+<template id="tpl-toast"><div class="toast"></div></template>
+
+<script src="/js/app.js"></script>
+</body>
+</html>
